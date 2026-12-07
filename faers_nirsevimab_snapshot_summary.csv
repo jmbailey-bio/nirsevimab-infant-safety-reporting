@@ -1,0 +1,134 @@
+section,metric,value,denominator,pct,note
+snapshot_metadata,openfda_event_last_updated,2026-10-28,,,Live OpenFDA drug/event.json snapshot
+snapshot_metadata,openfda_label_last_updated,2026-12-04,,,Live OpenFDA drug/label.json snapshot
+snapshot_metadata,beyfortus_label_effective_time,20261123,,,set_id=2f08fa60-f674-432d-801b-1f9514bd9b39; version=35
+snapshot_metadata,receivedate_min,20231003,,,
+snapshot_metadata,receivedate_max,20260930,,,
+snapshot_metadata,receiptdate_min,20231003,,,
+snapshot_metadata,receiptdate_max,20260930,,,
+snapshot_metadata,transmissiondate_min,20240109,,,
+snapshot_metadata,transmissiondate_max,20261010,,,
+snapshot_metadata,total_unique_reports,1805,1805,100.00,1:1 unique safetyreportid in OpenFDA JSON
+snapshot_metadata,total_nirsevimab_drug_entries,2002,,,177 reports contain >=2 nirsevimab drug entries
+snapshot_metadata,reports_with_duplicate_pt_entries,27,1805,1.50,Deduplicated to report-level PT presence
+snapshot_metadata,max_numeric_adult_age_years,91,,,Verified maximum numeric adult age (safetyreportid 24880947 = 91 y; 25277943 = 84 y)
+query_field_recall,medicinalproduct_nirsev_wildcard,319,1805,17.67,Misses 1486 reports vs full union
+query_field_recall,medicinalproduct_beyfort_wildcard,1492,1805,82.66,Misses 313 reports vs full union
+query_field_recall,activesubstancename_nirsev_wildcard,1802,1805,99.83,Misses 3 reports vs full union
+query_field_recall,openfda_generic_name,1793,1805,99.34,Misses 12 reports vs full union
+query_field_recall,openfda_substance_name,1793,1805,99.34,Misses 12 reports vs full union
+query_field_recall,openfda_brand_name,1793,1805,99.34,Misses 12 reports vs full union
+query_field_recall,full_union_query,1805,1805,100.00,"Union of medicinalproduct, activesubstancename, and openfda SPL fields"
+report_type_composition,reporttype_1,1767,1805,97.89,Spontaneous (1)
+report_type_composition,reporttype_2,36,1805,1.99,Report from study (2)
+report_type_composition,reporttype_3,2,1805,0.11,Other (3)
+seriousness_composition,serious_1,1151,1805,63.77,serious=1 (serious)
+seriousness_composition,non_serious_2,653,1805,36.18,serious=2 (explicitly non-serious)
+seriousness_composition,serious_unknown_missing,1,1805,0.06,Preserved separately (safetyreportid 25416390)
+expedite_criteria_literal,all_fulfillexpeditecriteria_1,1040,1805,57.62,fulfillexpeditecriteria=1 (Yes per OpenFDA drugevent.yaml)
+expedite_criteria_literal,all_fulfillexpeditecriteria_2,426,1805,23.60,fulfillexpeditecriteria=2 (No per OpenFDA drugevent.yaml)
+expedite_criteria_literal,all_fulfillexpeditecriteria_3,339,1805,18.78,"fulfillexpeditecriteria=3 (undocumented in drugevent.yaml; all US, missing companynumb & occurcountry)"
+expedite_criteria_literal,us_fulfillexpeditecriteria_1,39,775,5.03,fulfillexpeditecriteria=1 (Yes per OpenFDA drugevent.yaml)
+expedite_criteria_literal,us_fulfillexpeditecriteria_2,397,775,51.23,fulfillexpeditecriteria=2 (No per OpenFDA drugevent.yaml)
+expedite_criteria_literal,us_fulfillexpeditecriteria_3,339,775,43.74,"fulfillexpeditecriteria=3 (undocumented in drugevent.yaml; all US, missing companynumb & occurcountry)"
+expedite_criteria_literal,nonus_fulfillexpeditecriteria_1,1001,1030,97.18,fulfillexpeditecriteria=1 (Yes per OpenFDA drugevent.yaml)
+expedite_criteria_literal,nonus_fulfillexpeditecriteria_2,29,1030,2.82,fulfillexpeditecriteria=2 (No per OpenFDA drugevent.yaml)
+expedite_criteria_literal,nonus_fulfillexpeditecriteria_3,0,1030,0.00,"fulfillexpeditecriteria=3 (undocumented in drugevent.yaml; all US, missing companynumb & occurcountry)"
+country_attribution_psc,psc_US,775,1805,42.94,primarysourcecountry=US
+country_attribution_psc,psc_EU,541,1805,29.97,Literal OpenFDA primarysourcecountry=EU value
+country_attribution_psc,psc_FR,176,1805,9.75,primarysourcecountry=FR
+country_attribution_psc,psc_JP,75,1805,4.16,primarysourcecountry=JP
+country_attribution_psc,psc_ES,56,1805,3.10,primarysourcecountry=ES
+country_attribution_psc,psc_CN,33,1805,1.83,primarysourcecountry=CN
+country_attribution_psc,psc_AU,26,1805,1.44,primarysourcecountry=AU
+country_attribution_psc,psc_BR,19,1805,1.05,primarysourcecountry=BR
+country_attribution_psc,psc_CL,19,1805,1.05,primarysourcecountry=CL
+country_attribution_psc,psc_CA,14,1805,0.78,primarysourcecountry=CA
+country_attribution_psc,psc_PT,12,1805,0.66,primarysourcecountry=PT
+country_attribution_psc,psc_KR,12,1805,0.66,primarysourcecountry=KR
+country_attribution_concordance,psc_and_occurcountry_both_populated,1190,1805,65.93,1189/1190 concordant; 1 mismatch (27324052:EU/CH)
+case_version_handling,safetyreportversion_v1,1075,1805,59.56,
+case_version_handling,safetyreportversion_v2,544,1805,30.14,
+case_version_handling,safetyreportversion_v3,139,1805,7.70,
+case_version_handling,safetyreportversion_v4,33,1805,1.83,
+case_version_handling,safetyreportversion_v5,9,1805,0.50,
+case_version_handling,safetyreportversion_v6,3,1805,0.17,
+case_version_handling,safetyreportversion_v7,2,1805,0.11,
+case_version_handling,followup_versions_v2_plus,730,1805,40.44,OpenFDA retains latest version per safetyreportid
+case_version_handling,exact_signature_near_duplicate_clusters,52,,,Sensitivity screen: 129 reports (77 excess; 4.27%)
+case_version_handling,exact_signature_near_duplicate_excess_reports,77,1805,4.27,"Same primarysourcecountry, receivedate, age/unit/group, sex, serious, and PT set"
+case_version_handling,informative_reg_id_clusters,43,,,Sensitivity screen via shared companynumb/duplicatenumb excl. GLOBAL LP tags: 95 reports (52 excess; 2.88%)
+case_version_handling,informative_reg_id_excess_reports,52,1805,2.88,Captures resubmissions/cross-sender pairs across differing receivedates
+case_version_handling,combined_exact_or_reg_id_clusters,92,,,Union of exact-signature and informative reg-ID screens: 213 reports (121 excess; 6.70%)
+case_version_handling,combined_exact_or_reg_id_excess_reports,121,1805,6.70,Combined exact-signature or informative regulatory-identifier sensitivity
+case_version_handling,date_agnostic_fuzzy_clusters,164,,,Broader date-agnostic exact-demographic/PT screen (not a demonstrated upper bound): 517 reports (353 excess; 19.56%)
+case_version_handling,date_agnostic_fuzzy_excess_reports,353,1805,19.56,Broader date-agnostic screen lacking a demonstrated upper bound; may merge distinct single-PT reports
+numeric_age_strata,neonate_0_27d,315,1805,17.45,0 to <28 days (ICH E11 Neonate; excluding 0-year coded reports)
+numeric_age_strata,infant_28d_12m,967,1805,53.57,28 days to <=12 months (365.25 days)
+numeric_age_strata,age_gt12m_24m,50,1805,2.77,>12 to <=24 months (730.5 days; age at event alone cannot establish RSV season at dosing)
+numeric_age_strata,age_zero_decades_ambiguous_lt10y,0,1805,0.00,"Zero decades, age less than 10 years"
+numeric_age_strata,age_zero_months_ambiguous_lt1m,0,1805,0.00,"Zero months, age less than one month"
+numeric_age_strata,age_zero_years_ambiguous_lt1y,3,1805,0.17,Coded as patientonsetage=0 with unit=801 (Years); ambiguous <12m
+numeric_age_strata,child_adolescent_gt24m_lt18y,9,1805,0.50,>24 months to <18 years (age-at-event flag; cannot establish age at dosing)
+numeric_age_strata,adult_ge18y,50,1805,2.77,>=18 years (chosen operational cutoff; age-at-event flag up to 91 years)
+missing_age_composition,completely_missing_with_storage_device_quality_pt,76,193,39.38,Product-storage/syringe/device/quality PT present (alone does not establish absence of exposure)
+missing_age_composition,completely_missing_without_storage_device_quality_pt,117,193,60.62,Other reports lacking age fields
+missing_age_composition,q2_2025_missing_age_syringe_issue_reports,14,38,36.84,"All qualification=5, fe=2, serious=2; primarysourcecountry: EU=9, CN=2, CA=1, CH=1, US=1"
+selected_error_pt_composition,potential_or_intercepted__circumstance_or_information_capable_of_leading_to_medication_error,4,572,0.70,Included inside selected error-PT stratum (Circumstance or information capable of leading to medication error)
+selected_error_pt_composition,potential_or_intercepted__intercepted_product_prescribing_error,2,572,0.35,Included inside selected error-PT stratum (Intercepted product prescribing error)
+selected_error_pt_composition,potential_or_intercepted__intercepted_product_storage_error,1,572,0.17,Included inside selected error-PT stratum (Intercepted product storage error)
+selected_error_pt_composition,nonus_no_error_pt_marker_present_total,679,995,68.24,Non-US reports without a selected error PT carrying a composite RSV/LOE/LRTI marker PT
+selected_error_pt_composition,nonus_no_error_pt_marker_present_with_hospitalization,516,679,75.99,Hospitalization flag co-reported separately; marker PT does not establish breakthrough RSV or reason for admission
+older_age_at_event_flags,total_gt24m_or_adult_age_at_event,66,1805,3.66,"US=62, Non-US=4; age at event cannot establish age at dosing"
+older_age_at_event_flags,older_flag_with_selected_error_pt,57,66,86.36,Selected medication/administration error PT co-reported (overall)
+older_age_at_event_flags,older_flag_without_selected_error_pt,9,66,13.64,"Includes pregnancy exposure, occupational syringe injury, and non-error reports"
+older_age_at_event_flags,us_older_flag_with_selected_error_pt,54,62,87.10,US age-at-event >24m/adult flags with a selected error PT
+older_age_at_event_flags,agegroup_only_child_3_ambiguous_boundary,24,1805,1.33,ICH E2B Child (2-11 y) spans FDA 24-month boundary; excluded from both <=24m and >24m flags
+rsv_loe_lrti_markers,composite_marker_present,732,1805,40.55,"Any RSV-specific, lack-of-effect, or nonspecific LRTI PT present"
+rsv_loe_lrti_markers,rsv_specific_pt_present,609,1805,33.74,Dictionary RSV-specific PT present
+rsv_loe_lrti_markers,loe_pt_without_rsv_specific,81,1805,4.49,Lack-of-effect PT without RSV-specific PT
+rsv_loe_lrti_markers,nonspec_lrti_pt_only,42,1805,2.33,Nonspecific bronchiolitis/LRTI PT without RSV-specific or LOE PT
+rsv_loe_lrti_markers,composite_marker_absent,1073,1805,59.45,No composite RSV/LOE/LRTI marker PT present
+marker_absent_tier3b_coreports,hhe_all_faers_with_ped_vax,3,6,50.00,Pediatric-eligible vaccine co-listing among all FAERS HHE reports
+marker_absent_tier3b_coreports,hhe_within_tier3b_marker_absent_with_ped_vax,2,2,100.00,"Among 67 marker-absent Tier 3B reports, 2 included HHE (both co-listed pediatric-eligible vaccines)"
+apnoea_lag_sensitivity,apnoea_marker_absent_lag_raw_ids,140.0,61,42.62,140.0 d (IQR 34.8–192.8; n = 26/61 with dates)
+apnoea_lag_sensitivity,apnoea_marker_absent_lag_reg_id_reps,140.0,59,40.68,140.0 d (IQR 35.0–188.2; n = 24/59 with dates)
+apnoea_lag_sensitivity,apnoea_marker_absent_lag_combined_reps,140.0,48,50.00,140.0 d (IQR 35.0–188.2; n = 24/48 with dates)
+apnoea_lag_sensitivity,apnoea_marker_absent_lag_spontaneous_only,140.0,54,48.15,140.0 d (IQR 34.8–192.8; n = 26/54 with dates)
+vaccine_date_overlap,us_ped_vax_colisted_all_geo_denom,94,775,12.13,Numerator excludes adult-flagged reports; denominator = all geographic reports (incl. adult-flagged)
+vaccine_date_overlap,us_ped_vax_colisted_nonadult_denom,94,721,13.04,Denominator = reports without an adult flag (incl. unknown ages)
+vaccine_date_overlap,us_ped_vax_matching_complete_start_dates,13,94,13.83,Matching complete YYYYMMDD recorded drugstartdate for nirsevimab and flagged vaccine
+vaccine_date_overlap,us_ped_vax_non_matching_complete_date,5,94,5.32,Complete non-matching recorded start dates
+vaccine_date_overlap,us_ped_vax_missing_comparable_dates,76,94,80.85,Lacking comparable complete start dates
+vaccine_date_overlap,nonus_ped_vax_colisted_all_geo_denom,71,1030,6.89,Numerator excludes adult-flagged reports; denominator = all geographic reports (incl. adult-flagged)
+vaccine_date_overlap,nonus_ped_vax_colisted_nonadult_denom,71,1027,6.91,Denominator = reports without an adult flag (incl. unknown ages)
+vaccine_date_overlap,nonus_ped_vax_matching_complete_start_dates,16,71,22.54,Matching complete YYYYMMDD recorded drugstartdate for nirsevimab and flagged vaccine
+vaccine_date_overlap,nonus_ped_vax_non_matching_complete_date,11,71,15.49,Complete non-matching recorded start dates
+vaccine_date_overlap,nonus_ped_vax_missing_comparable_dates,44,71,61.97,Lacking comparable complete start dates
+analytic_cohort_denominators,cohort_all_reports,1805,1805,100.00,All OpenFDA FAERS reports mentioning nirsevimab (2023Q4-2026Q3)
+analytic_cohort_denominators,cohort_spontaneous_only_rt1,1767,1805,97.89,Spontaneous reports only (reporttype=1; excludes 36 study & 2 other)
+analytic_cohort_denominators,cohort_suspect_only,1791,1805,99.22,Nested Filter 1: Nirsevimab drugcharacterization=1 (PS/SS merged in OpenFDA)
+analytic_cohort_denominators,cohort_suspect_and_recovered_pediatric_le24m,1511,1805,83.71,Nested Filter 2: Suspect-only AND (numeric <=24m incl. 0y OR agegroup-only 1/2)
+analytic_cohort_denominators,cohort_suspect_and_numeric_le24m,1324,1805,73.35,Nested Filter 3: Suspect-only AND numeric <=24m (incl. 0y)
+analytic_cohort_denominators,cohort_strict_pos_numeric_suspect_le24m,1323,1805,73.30,Nested Filter 4: Suspect-only AND strictly positive numeric >0 to <=24m
+analytic_cohort_denominators,cohort_recovered_pediatric_le24m,1522,1805,84.32,Alternative (all roles): Numeric <=24m (incl. 0y) OR agegroup-only Neonate (1)/Infant (2)
+analytic_cohort_denominators,cohort_numeric_only_le24m,1335,1805,73.96,Alternative (all roles): Numeric patientonsetage <=24m (incl. 0y)
+analytic_cohort_denominators,cohort_touffaha_window_suspect_num_le24m,667,1805,36.95,"Retrospective initial-receipt subset (receivedate <=2025-03-31, suspect-only, numeric <=24m)"
+product_role_handling,sole_suspect,1703,1805,94.35,Sole suspect (drugcharacterization=1 only; no other suspect drug)
+product_role_handling,co_suspect,88,1805,4.88,Co-suspect (drugcharacterization=1 alongside >=1 other suspect drug)
+product_role_handling,concomitant_only,11,1805,0.61,Concomitant only (drugcharacterization=2)
+product_role_handling,interacting_only,2,1805,0.11,Interacting only (drugcharacterization=3)
+product_role_handling,not_administered,1,1805,0.06,"Drug not administered (drugcharacterization=4, E2B R3)"
+product_role_handling,any_suspect_drugcharacterization_1,1791,1805,99.22,OpenFDA merges raw FAERS PS and SS into drugcharacterization=1
+field_completeness,occurcountry_missing,615,1805,34.07,vs primarysourcecountry missing=0
+field_completeness,primarysourcecountry_missing,0,1805,0.00,
+field_completeness,patientsex_known_male_or_female,1377,1805,76.29,
+field_completeness,patientweight_present,833,1805,46.15,Weight-based dosing threshold (<5 kg vs >=5 kg) missing in remaining reports
+duration_reporting,median_start_to_initial_receive_days,64.0,1805,56.79,Median start-to-initial-receive duration: 64.0 d (IQR 17.0–121.0; n = 1025/1805 with dates) (not onset)
+duration_reporting,median_start_to_latest_receipt_days,114.0,1805,56.79,Median start-to-latest-receipt duration: 114.0 d (IQR 27.0–264.0; n = 1025/1805 with dates) (not onset)
+duration_reporting,median_start_to_stop_days,0.0,1805,53.07,Median recorded start-to-stop interval: 0.0 d (IQR 0.0–0.0; n = 958/1805 with dates) (2/958 positive; matching dates alone establish neither injection count nor route)
+duration_reporting,start_to_stop_positive_intervals_n,2,958,0.21,"Positive report-level start-to-stop intervals: 24834710:16d, 24840206:1d"
+historical_window_comparison,received_through_2025_03_31_all,851,1805,47.15,Retrospective initial-receipt subset (receivedate<=2025-03-31); 322/851 had latest receiptdate>2025-03-31
+historical_window_comparison,received_through_2025_03_31_suspect_numeric_le24m,667,1805,36.95,Retrospective initial-receipt subset; 221/667 had latest receiptdate>2025-03-31 (not a frozen Mar 2025 extract)
+historical_window_comparison,received_through_2025_03_31_suspect_num_le24m_post_mar2025_receipt,221,667,33.13,Share of 667 historical-window initial-receipt records updated after 2025-03-31
+historical_window_comparison,post_2025_03_31_incremental_reports,954,1805,52.85,Initial receivedate in 2025Q2-2026Q3

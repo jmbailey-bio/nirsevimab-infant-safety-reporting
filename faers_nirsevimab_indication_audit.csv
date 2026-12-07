@@ -1,0 +1,61 @@
+level,geography,category,description,count,denominator,pct,ci95
+drug_entry_nirsevimab,All,prophylaxis_immunisation,"Explicit prophylaxis / immunisation (e.g., RSV immunisation, antiviral prophylaxis) (descriptive drug-entry proportion; nested within reports)",1051,2002,52.50,"NA (nested within 1,805 reports)"
+drug_entry_nirsevimab,All,target_disease_coded,"Target disease coded as indication (e.g., RSV infection / RSV bronchiolitis) (descriptive drug-entry proportion; nested within reports)",61,2002,3.05,"NA (nested within 1,805 reports)"
+drug_entry_nirsevimab,All,other_specified,"Other specified indication (e.g., premature baby, CHD, trisomy 21, asthma) (descriptive drug-entry proportion; nested within reports)",29,2002,1.45,"NA (nested within 1,805 reports)"
+drug_entry_nirsevimab,All,explicit_unknown,Explicit 'Product used for unknown indication' (descriptive drug-entry proportion; nested within reports),47,2002,2.35,"NA (nested within 1,805 reports)"
+drug_entry_nirsevimab,All,blank_missing,Blank / missing indication field (descriptive drug-entry proportion; nested within reports),814,2002,40.66,"NA (nested within 1,805 reports)"
+report_hier_via_nirsevimab_entry,All,prophylaxis_immunisation,"Hierarchical report-level (Explicit prophylaxis / immunisation (e.g., RSV immunisation, antiviral prophylaxis))",1032,1805,57.17,54.88–59.44
+report_hier_via_nirsevimab_entry,All,target_disease_coded,"Hierarchical report-level (Target disease coded as indication (e.g., RSV infection / RSV bronchiolitis))",54,1805,2.99,2.30–3.88
+report_hier_via_nirsevimab_entry,All,other_specified,"Hierarchical report-level (Other specified indication (e.g., premature baby, CHD, trisomy 21, asthma))",25,1805,1.39,0.94–2.04
+report_hier_via_nirsevimab_entry,All,explicit_unknown,Hierarchical report-level (Explicit 'Product used for unknown indication'),46,1805,2.55,1.92–3.38
+report_hier_via_nirsevimab_entry,All,blank_missing,Hierarchical report-level (Blank / missing indication field),648,1805,35.90,33.72–38.14
+report_hier_via_any_drug_entry,All,prophylaxis_immunisation,"Hierarchical report-level (Explicit prophylaxis / immunisation (e.g., RSV immunisation, antiviral prophylaxis))",1078,1805,59.72,57.44–61.96
+report_hier_via_any_drug_entry,All,target_disease_coded,"Hierarchical report-level (Target disease coded as indication (e.g., RSV infection / RSV bronchiolitis))",53,1805,2.94,2.25–3.82
+report_hier_via_any_drug_entry,All,other_specified,"Hierarchical report-level (Other specified indication (e.g., premature baby, CHD, trisomy 21, asthma))",40,1805,2.22,1.63–3.00
+report_hier_via_any_drug_entry,All,explicit_unknown,Hierarchical report-level (Explicit 'Product used for unknown indication'),30,1805,1.66,1.17–2.36
+report_hier_via_any_drug_entry,All,blank_missing,Hierarchical report-level (Blank / missing indication field),604,1805,33.46,31.32–35.67
+report_via_nirsevimab_entry,All,known_non_unknown_indication,"Any non-blank, non-unknown indication on a nirsevimab entry",1111,1805,61.55,59.28–63.77
+report_via_nirsevimab_entry,All,prophylaxis_immunisation,Explicit prophylaxis/immunisation indication on a nirsevimab entry,1032,1805,57.17,54.88–59.44
+report_via_nirsevimab_entry,All,target_disease_coded,Target disease (RSV infection/bronchiolitis) coded on a nirsevimab entry,60,1805,3.32,2.59–4.26
+report_via_any_drug_entry,All,known_non_unknown_indication,"Any non-blank, non-unknown indication on ANY drug entry in report",1171,1805,64.88,62.64–67.04
+report_via_any_drug_entry,All,prophylaxis_immunisation,Explicit prophylaxis/immunisation indication on ANY drug entry in report,1078,1805,59.72,57.44–61.96
+drug_entry_nirsevimab,US,prophylaxis_immunisation,"Explicit prophylaxis / immunisation (e.g., RSV immunisation, antiviral prophylaxis) (descriptive drug-entry proportion; nested within reports)",418,881,47.45,NA (nested within 775 reports)
+drug_entry_nirsevimab,US,target_disease_coded,"Target disease coded as indication (e.g., RSV infection / RSV bronchiolitis) (descriptive drug-entry proportion; nested within reports)",26,881,2.95,NA (nested within 775 reports)
+drug_entry_nirsevimab,US,other_specified,"Other specified indication (e.g., premature baby, CHD, trisomy 21, asthma) (descriptive drug-entry proportion; nested within reports)",16,881,1.82,NA (nested within 775 reports)
+drug_entry_nirsevimab,US,explicit_unknown,Explicit 'Product used for unknown indication' (descriptive drug-entry proportion; nested within reports),6,881,0.68,NA (nested within 775 reports)
+drug_entry_nirsevimab,US,blank_missing,Blank / missing indication field (descriptive drug-entry proportion; nested within reports),415,881,47.11,NA (nested within 775 reports)
+report_hier_via_nirsevimab_entry,US,prophylaxis_immunisation,"Hierarchical report-level (Explicit prophylaxis / immunisation (e.g., RSV immunisation, antiviral prophylaxis))",406,775,52.39,48.87–55.88
+report_hier_via_nirsevimab_entry,US,target_disease_coded,"Hierarchical report-level (Target disease coded as indication (e.g., RSV infection / RSV bronchiolitis))",20,775,2.58,1.68–3.95
+report_hier_via_nirsevimab_entry,US,other_specified,"Hierarchical report-level (Other specified indication (e.g., premature baby, CHD, trisomy 21, asthma))",14,775,1.81,1.08–3.01
+report_hier_via_nirsevimab_entry,US,explicit_unknown,Hierarchical report-level (Explicit 'Product used for unknown indication'),6,775,0.77,0.36–1.68
+report_hier_via_nirsevimab_entry,US,blank_missing,Hierarchical report-level (Blank / missing indication field),329,775,42.45,39.02–45.96
+report_hier_via_any_drug_entry,US,prophylaxis_immunisation,"Hierarchical report-level (Explicit prophylaxis / immunisation (e.g., RSV immunisation, antiviral prophylaxis))",418,775,53.94,50.42–57.42
+report_hier_via_any_drug_entry,US,target_disease_coded,"Hierarchical report-level (Target disease coded as indication (e.g., RSV infection / RSV bronchiolitis))",19,775,2.45,1.58–3.80
+report_hier_via_any_drug_entry,US,other_specified,"Hierarchical report-level (Other specified indication (e.g., premature baby, CHD, trisomy 21, asthma))",14,775,1.81,1.08–3.01
+report_hier_via_any_drug_entry,US,explicit_unknown,Hierarchical report-level (Explicit 'Product used for unknown indication'),4,775,0.52,0.20–1.32
+report_hier_via_any_drug_entry,US,blank_missing,Hierarchical report-level (Blank / missing indication field),320,775,41.29,37.88–44.79
+report_via_nirsevimab_entry,US,known_non_unknown_indication,"Any non-blank, non-unknown indication on a nirsevimab entry",440,775,56.77,53.26–60.22
+report_via_nirsevimab_entry,US,prophylaxis_immunisation,Explicit prophylaxis/immunisation indication on a nirsevimab entry,406,775,52.39,48.87–55.88
+report_via_nirsevimab_entry,US,target_disease_coded,Target disease (RSV infection/bronchiolitis) coded on a nirsevimab entry,26,775,3.35,2.30–4.87
+report_via_any_drug_entry,US,known_non_unknown_indication,"Any non-blank, non-unknown indication on ANY drug entry in report",451,775,58.19,54.69–61.62
+report_via_any_drug_entry,US,prophylaxis_immunisation,Explicit prophylaxis/immunisation indication on ANY drug entry in report,418,775,53.94,50.42–57.42
+drug_entry_nirsevimab,Non-US,prophylaxis_immunisation,"Explicit prophylaxis / immunisation (e.g., RSV immunisation, antiviral prophylaxis) (descriptive drug-entry proportion; nested within reports)",633,1121,56.47,"NA (nested within 1,030 reports)"
+drug_entry_nirsevimab,Non-US,target_disease_coded,"Target disease coded as indication (e.g., RSV infection / RSV bronchiolitis) (descriptive drug-entry proportion; nested within reports)",35,1121,3.12,"NA (nested within 1,030 reports)"
+drug_entry_nirsevimab,Non-US,other_specified,"Other specified indication (e.g., premature baby, CHD, trisomy 21, asthma) (descriptive drug-entry proportion; nested within reports)",13,1121,1.16,"NA (nested within 1,030 reports)"
+drug_entry_nirsevimab,Non-US,explicit_unknown,Explicit 'Product used for unknown indication' (descriptive drug-entry proportion; nested within reports),41,1121,3.66,"NA (nested within 1,030 reports)"
+drug_entry_nirsevimab,Non-US,blank_missing,Blank / missing indication field (descriptive drug-entry proportion; nested within reports),399,1121,35.59,"NA (nested within 1,030 reports)"
+report_hier_via_nirsevimab_entry,Non-US,prophylaxis_immunisation,"Hierarchical report-level (Explicit prophylaxis / immunisation (e.g., RSV immunisation, antiviral prophylaxis))",626,1030,60.78,57.76–63.71
+report_hier_via_nirsevimab_entry,Non-US,target_disease_coded,"Hierarchical report-level (Target disease coded as indication (e.g., RSV infection / RSV bronchiolitis))",34,1030,3.30,2.37–4.58
+report_hier_via_nirsevimab_entry,Non-US,other_specified,"Hierarchical report-level (Other specified indication (e.g., premature baby, CHD, trisomy 21, asthma))",11,1030,1.07,0.60–1.90
+report_hier_via_nirsevimab_entry,Non-US,explicit_unknown,Hierarchical report-level (Explicit 'Product used for unknown indication'),40,1030,3.88,2.86–5.24
+report_hier_via_nirsevimab_entry,Non-US,blank_missing,Hierarchical report-level (Blank / missing indication field),319,1030,30.97,28.22–33.86
+report_hier_via_any_drug_entry,Non-US,prophylaxis_immunisation,"Hierarchical report-level (Explicit prophylaxis / immunisation (e.g., RSV immunisation, antiviral prophylaxis))",660,1030,64.08,61.10–66.95
+report_hier_via_any_drug_entry,Non-US,target_disease_coded,"Hierarchical report-level (Target disease coded as indication (e.g., RSV infection / RSV bronchiolitis))",34,1030,3.30,2.37–4.58
+report_hier_via_any_drug_entry,Non-US,other_specified,"Hierarchical report-level (Other specified indication (e.g., premature baby, CHD, trisomy 21, asthma))",26,1030,2.52,1.73–3.67
+report_hier_via_any_drug_entry,Non-US,explicit_unknown,Hierarchical report-level (Explicit 'Product used for unknown indication'),26,1030,2.52,1.73–3.67
+report_hier_via_any_drug_entry,Non-US,blank_missing,Hierarchical report-level (Blank / missing indication field),284,1030,27.57,24.93–30.38
+report_via_nirsevimab_entry,Non-US,known_non_unknown_indication,"Any non-blank, non-unknown indication on a nirsevimab entry",671,1030,65.15,62.18–67.99
+report_via_nirsevimab_entry,Non-US,prophylaxis_immunisation,Explicit prophylaxis/immunisation indication on a nirsevimab entry,626,1030,60.78,57.76–63.71
+report_via_nirsevimab_entry,Non-US,target_disease_coded,Target disease (RSV infection/bronchiolitis) coded on a nirsevimab entry,34,1030,3.30,2.37–4.58
+report_via_any_drug_entry,Non-US,known_non_unknown_indication,"Any non-blank, non-unknown indication on ANY drug entry in report",720,1030,69.90,67.03–72.63
+report_via_any_drug_entry,Non-US,prophylaxis_immunisation,Explicit prophylaxis/immunisation indication on ANY drug entry in report,660,1030,64.08,61.10–66.95

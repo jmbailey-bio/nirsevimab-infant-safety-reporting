@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, datasets, or preprint, please cite it as below."
+title: "Age Completeness, Regulatory Channel Asymmetry, and Label-Anchored Hypersensitivity Ascertainment in FAERS Reports Mentioning Nirsevimab Across Three RSV Seasons (2023-2026)"
+type: software
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    email: "jacob.michael.bailey@gmail.com"
+    affiliation: "Independent Researcher"
+date-released: "2026-12-07"
+version: "1.0.0"
+doi: "10.5281/zenodo.24918482"
+repository-code: "https://github.com/jmbailey-bio/nirsevimab-infant-safety-reporting"
+license: "MIT"
+keywords:
+  - nirsevimab
+  - Beyfortus
+  - respiratory syncytial virus
+  - OpenFDA FAERS
+  - pharmacovigilance
+  - reporting quality
+  - age completeness
+  - hypersensitivity ascertainment
+  - MedWatch
+  - VAERS

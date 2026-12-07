@@ -1,0 +1,6 @@
+expected_operational_code,expected_operational_label,observed_patientagegroup_code,observed_patientagegroup_label,n_reports,concordance_status,boundary_detail
+1,Neonate (1),1,Neonate (1),113,Concordant (exact operational match),
+2,Infant (2),2,Infant (2),462,Concordant (exact operational match),Includes 4 exact 28-day / 4-week reports (ICH E11 Infant starts at day 28)
+3,Child (3),3,Child (3),8,Concordant (exact operational match),Includes 4 exact 24-month / 2-year reports (ICH E11 Child starts at age 2; retained in separate FDA <=24m rule)
+5,Adult (5),5,Adult (5),11,Concordant (exact operational match),Includes 2 exact 18-year reports (chosen operational Adult cutoff at age 18)
+6,Elderly (6),6,Elderly (6),5,Concordant (exact operational match),
