@@ -7,7 +7,7 @@ Not yet passed internal AI review.
 
 ## Overview
 
-Reproducible, strictly descriptive clinical pharmacovigilance reporting-quality audit of all OpenFDA FAERS reports mentioning **nirsevimab / Beyfortus** (`last_updated: 2026-10-28`, `receivedate: 2023-10-03` to `2026-09-30`, `N = 1,805` unique `safetyreportid` records across `2,002` nirsevimab drug entries: `1,767` spontaneous [`reporttype = 1`], `36` study [`reporttype = 2`], `2` other [`reporttype = 3`]) anchored to single-field verbatim excerpts across ten audited entries of the November 23, 2026 US FDA Prescribing Information (`set_id: 2f08fa60-f674-432d-801b-1f9514bd9b39`, version `35`, BLA `761328`).
+Descriptive clinical pharmacovigilance reporting-quality audit of all OpenFDA FAERS reports mentioning **nirsevimab / Beyfortus** (`last_updated: 2026-10-28`, `receivedate: 2023-10-03` to `2026-09-30`, `N = 1,805` unique `safetyreportid` records across `2,002` nirsevimab drug entries: `1,767` spontaneous [`reporttype = 1`], `36` study [`reporttype = 2`], `2` other [`reporttype = 3`]) anchored to single-field verbatim excerpts across ten audited entries of the November 23, 2026 US FDA Prescribing Information (`set_id: 2f08fa60-f674-432d-801b-1f9514bd9b39`, version `35`, BLA `761328`).
 
 **Scope Boundaries:**
 - Strictly descriptive clinical reporting-quality audit only.
