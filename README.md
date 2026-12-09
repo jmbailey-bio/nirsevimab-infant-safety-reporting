@@ -1,5 +1,7 @@
 # Age Completeness, Regulatory Channel Asymmetry, and Label-Anchored Hypersensitivity Ascertainment in FAERS Reports Mentioning Nirsevimab (2023–2026)
 
+Not yet passed internal AI review.
+
 **Author:** Jacob M. Bailey (`Independent Researcher`; ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))
 **DOI:** `10.5281/zenodo.24918482` | **License:** MIT
 
